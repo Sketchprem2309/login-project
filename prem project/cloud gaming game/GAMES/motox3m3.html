@@ -1,0 +1,45 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+<head>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/7784/7784482.png">
+    <meta name="robots" content="noindex, follow" />
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>MotoX3M - Games - The HTML Project SL</title>
+    <style>
+         body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#gm-area {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+} 
+    </style>
+</head>
+<body>
+    <iframe class="gm-iframe" id="gm-area" src="https://23azostore.github.io/s8/moto-x3m" width="1070" height="540" scrolling="none" frameborder="0" allowfullscreen></iframe>
+    <script>
+        document.getElementById("gm-area").addEventListener("click", function() {
+            let iframe = document.getElementById("gm-area");
+            if (iframe.requestFullscreen) {
+                iframe.requestFullscreen();
+            } else if (iframe.mozRequestFullScreen) { // Firefox
+                iframe.mozRequestFullScreen();
+            } else if (iframe.webkitRequestFullscreen) { // Chrome, Safari, Opera
+                iframe.webkitRequestFullscreen();
+            } else if (iframe.msRequestFullscreen) { // IE/Edge
+                iframe.msRequestFullscreen();
+            }
+        });
+    </script>     
+</body>
+</html>
